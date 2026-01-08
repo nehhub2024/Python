@@ -1,0 +1,7 @@
+# filewrite
+st="Hey harry you are amazing"
+
+f=open("myfile.txt","w")
+
+f.write(st)
+f.close()
